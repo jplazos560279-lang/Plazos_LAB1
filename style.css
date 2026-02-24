@@ -1,0 +1,93 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f4f6f9;
+  color: #333;
+  padding: 40px;
+}
+
+/* Navigation */
+div {
+  background: #1e293b;
+  padding: 15px 20px;
+  border-radius: 8px;
+}
+
+div a {
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: 500;
+  padding: 8px 14px;
+  border-radius: 6px;
+  transition: 0.3s ease;
+}
+
+div a:hover {
+  background: #3b82f6;
+}
+
+/* Horizontal line */
+hr {
+  margin: 20px 0;
+  border: none;
+  height: 2px;
+  background: #e2e8f0;
+}
+
+/* Title */
+h2 {
+  margin-bottom: 20px;
+  font-size: 28px;
+  color: #1e293b;
+}
+
+/* Dashboard Card Style */
+ul {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+ul li {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  font-size: 16px;
+}
+
+ul li b {
+  display: block;
+  margin-top: 10px;
+  font-size: 22px;
+  color: #3b82f6;
+}
+
+/* Quick Links */
+p {
+  font-size: 0px;
+}
+
+p a {
+  font-size: 16px;
+  text-decoration: none;
+  background: #3b82f6;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 6px;
+  margin-right: 8px;
+  transition: 0.3s ease;
+}
+
+p a:hover {
+  background: #2563eb;
+}
