@@ -1,11 +1,9 @@
-/* Reset */
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
-/* Body */
 body {
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   background: #f4f6f9;
@@ -13,7 +11,6 @@ body {
   padding: 40px;
 }
 
-/* Navigation */
 div {
   background: #1e293b;
   padding: 15px 20px;
@@ -33,7 +30,6 @@ div a:hover {
   background: #3b82f6;
 }
 
-/* Horizontal line */
 hr {
   margin: 20px 0;
   border: none;
@@ -41,14 +37,12 @@ hr {
   background: #e2e8f0;
 }
 
-/* Title */
 h2 {
   margin-bottom: 20px;
   font-size: 28px;
   color: #1e293b;
 }
 
-/* Dashboard Card Style */
 ul {
   list-style: none;
   display: grid;
@@ -72,7 +66,6 @@ ul li b {
   color: #3b82f6;
 }
 
-/* Quick Links */
 p {
   font-size: 0px;
 }
